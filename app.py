@@ -48,7 +48,7 @@ with tab_simular:
         n_prod = st.number_input("Número de productos", 1, 20, 1)
         n_vend = st.number_input("Número de vendedores", 1, int(n_prod), 1)
         peso = st.number_input("Peso total (gramos)", 0, 100000, 700, step=100)
-        fotos = st.number_input("Fotos en la publicación", 1, 20, 2)
+        fotos = st.number_input("Fotos del producto en la tienda", 1, 20, 2)
     with c3:
         st.subheader("Pago")
         valor = st.number_input("Valor de los productos (R$)", 1.0, 15000.0, 90.0)
